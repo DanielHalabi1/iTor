@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "783290801180",
+    "project_id": "itor-fa2d4",
+    "storage_bucket": "itor-fa2d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783290801180:android:622ac4b82797fedc5393d9",
+        "android_client_info": {
+          "package_name": "com.example.itor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2hjfnuuBmNYvnx8JpMunT_kvlq0vSJA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
